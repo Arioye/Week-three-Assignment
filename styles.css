@@ -1,0 +1,25 @@
+body{
+    background-color: aqua;
+    color: brown;
+}
+
+.Trainee{
+    font-size: 15px;
+    justify-content:center; 
+    color:blue;
+    background-color: beige;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#Activity{
+    background-color: black;
+    color: azure;
+    padding: 10px 10px;
+    margin: 10px;
+    border: 10px;
+    font-size: 15px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
